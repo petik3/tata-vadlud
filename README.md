@@ -1,0 +1,18 @@
+# Tata vadlúdszemmel
+
+Böngészőben futó 3D Tata és környéke, amelyet vadlúdként lehet bejárni: évszakok, napszakok, időjárás, telelő ludak, vár, tavak, utcák.
+
+**Játék:** https://petik3.github.io/tata-vadlud/
+
+Számítógépre készült, WebGL2 kell hozzá (Chrome ajánlott). Az első betöltés körülbelül 28 MB.
+
+Ez a tároló a kész, lefordított játékot tartalmazza.
+
+## Források
+
+- Térképadat: © [OpenStreetMap közreműködők](https://www.openstreetmap.org/copyright), ODbL. A `data/tata.dat` ebből származó adatbázis, amely szintén az [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) feltételei szerint használható.
+- Domborzat: [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/)
+- Utcai fényképek a házak felméréséhez: [Panoramax](https://panoramax.fr), SIDLER22 képei, CC BY-SA 4.0. A képek nem részei a játéknak.
+- A Színes Iskola homlokzatához mintául egy Wikimedia Commons-felvétel szolgált (2015, CC BY-SA 3.0).
+
+Hangulatában Tata, nem pontos mása: sok épület magassága és homlokzata generált.
