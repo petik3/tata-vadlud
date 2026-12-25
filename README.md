@@ -17,6 +17,9 @@ Ez a tároló a kész, lefordított játékot tartalmazza.
 - Harangláb, Turul, Ranzinger Vince kilátó
 - Színes Iskola és a Fényes fasor
 - bevásárlónegyed az Új út és a Május 1. út között, Tesco
+- Bacsó Béla lakótelep, a Szent István utca és a Gesztenye fasor társasházai
+- vasútállomás: felvételi épület, peronok, gyaloghíd, sínek
+- a Jázmin utca vége: Castanea gyógyszertár, a volt Jázmin bisztró
 - Fényes fürdő, Fényes tanösvény, Klapka György laktanya
 
 ## Források
@@ -31,6 +34,8 @@ A fényképek csak mintául szolgáltak, egyik sincs benne a játékban:
 - Harangláb: József Süveg, MZSVKTATA, szabadoszoltan, emerico (Wikimedia Commons, CC BY-SA 3.0 és 2.5).
 - Turul: Gajárszki László, Eli Duke (CC BY-SA 2.0), Pasztilla (CC BY-SA 4.0), Sztudva Gyöngyi, Lucid Dreamer24 (CC BY-SA 3.0), Wikimedia Commons.
 - Ranzinger Vince kilátó: Globetrotter19 (CC BY-SA 3.0), Medit71 (CC BY-SA 4.0), Wikimedia Commons.
+- Vasútállomás: a Wikimedia Commons [Main building of Tata train station](https://commons.wikimedia.org/wiki/Category:Main_building_of_Tata_train_station) gyűjteményének képei.
+- Jázmin utca: a gyógyszertár [cégadatai](https://www.emis.cn/php/company-profile/HU/Castanea_Patika_Bt_en_3218343.html), a [Jázmin étterem és bisztró](https://ke.hu.museum-digital.org/pdf/object/646055.pdf?lang=hu) múzeumi adatlapja.
 - Bevásárlónegyed és Tesco: [SPAR International](https://spar-international.com/news/interspar-hypermarket-opens-in-tata-hungary/), [Magyar Építők 2019](https://magyarepitok.hu/mi-epul/2019/06/atadtak-a-spar-kulonleges-faszerkezettel-epitett-aruhazat) és [2018](https://magyarepitok.hu/aktualis/2018/07/igy-epul-fel-tata-uj-nyolcezer-negyzetmeteres-aruhaza), [az új városi piac építése](https://arhiv.tata.hu/19571/megkezdodott_az_uj_varosi_piac_epitese), [Kemma a piacról](https://www.kemma.hu/helyi-kozelet/2020/06/megnyilt-tatan-az-uj-varosi-piac), [tata.hu a körforgalomról](https://tata.hu/megnyitottak-az-uj-uti-korforgalmat/).
 - Kossuth tér: Wikimedia Commons-felvételek; a város Fellner 300 füzete és az [Angolpark rehabilitációs terve](https://arhiv.tata.hu/system/files/angolpark_rehab_100622.pdf).
 - Cseke-tó: [Malomkert](https://www.hellotata.hu/malomkert-malomtorteneti-elmenypark/) és [terve](https://arhiv.tata.hu/system/files/malomkert_honlap.pdf), [Angolkert-dolgozat](https://stud.mater.uni-mate.hu/10863/1/835466915.pdf), [az edzőtábor 1965-ben](https://ke.hu.museum-digital.org/object/647895) (Nényei Előd, CC BY-NC-SA), [konditerem](https://infostart.hu/sport/2013/03/12/uj-konditerem-a-tatai-edzotaborban-550913), [stadion](https://www.magyarfutball.hu/en/stadion/973), Wikimedia Commons-felvételek.
@@ -45,4 +50,6 @@ Hangulatában Tata, nem pontos mása. Az utak, az épületek alaprajza és a tav
 - az edzőtábor csarnokainak, a játszótérnek és a kondiparknak a kinézete, a teniszpályák elrendezése;
 - a Kálvária-domb szintjei, a székely kapu és a Kőfaragó-ház hátsó szárnyai;
 - a Színes Iskola udvari tárgyainak pontos helye;
+- a lakótelep déli és északi házainak (66/12–66/20.), a tiszti szállónak és a pontházak bejárati oldalának kinézete, a Gesztenye fasor 20–34. és a 47.;
+- a vasúti peronok berendezésének pontos helye és a gyaloghíd méretei;
 - a Klapka György laktanya épületeinek kinézete és a járművek helye.
