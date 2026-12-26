@@ -12,10 +12,10 @@ Ez a tároló a kész, lefordított játékot tartalmazza.
 
 - a vár a híddal és a palotával, a Cifra-malom, az Esterházy-kastély és a lovarda, az Öreg-tó
 - Tóváros utcái, a Művelődési Központ, a Vaszary János iskola két épülete udvarral
-- az Ady Endre utca eleje: bíróság, könyvtár, üzletek, Kapucinus templom
+- az Ady Endre utca: bíróság, könyvtár, üzletek, Kapucinus templom, Est mozi
 - Kossuth tér: városháza, Nagytemplom, Fellner Jakab szobra, a tér műemlék házai
 - Kálvária-domb: sziklafal és kőfejtőudvar, Fellner Jakab kilátó, kápolna, keresztek, Kőfaragó-ház
-- a Cseke-tó környéke: Olimpiai Edzőtábor, játszótér, Angolkert, Malomkert; nyáron sárkányhajók az Öreg-tavon
+- a Cseke-tó környéke: Olimpiai Edzőtábor, játszótér, Angolkert, Malomkert, a Morris a Szamár vendéglő; a tó körüli ligetben közel 3800 fa a valódi helyén; nyáron sárkányhajók az Öreg-tavon
 - Harangláb, Turul, Ranzinger Vince kilátó
 - Színes Iskola az óvodások játszóterével, Fényes fasor, Baji-vízfolyás, Fényes Lakópark
 - bevásárlónegyed az Új út és a Május 1. út között a Meridián üzletházzal, Piac tér, Tesco
@@ -24,7 +24,7 @@ Ez a tároló a kész, lefordított játékot tartalmazza.
 - a Zsigmond és a Jázmin utca sarkának üzletei, a Jázmin utca vége a Castanea gyógyszertárral
 - Gesztenye fasor: a Geszti Fagyizó és Kávézó a szomszédos házakkal, kerítésekkel, fákkal
 - Fényes fürdő, Fényes tanösvény, Klapka György laktanya
-- Dunaalmás: a két templom, a Nagymalom, a kőfejtők, a Kőpite, a Dávid-kilátó
+- Dunaalmás: a két templom, a Nagymalom, a kőfejtők, a Kőpite, a Dávid-kilátó; a Lilla út és a Hegyalja utca hegyoldala 206 házzal, közel 7850 fával, szőlővel; a lángosozó a Dunasor úton
 - Neszmély: a két templom, a hajóskanzen és a Dunai komp; hajóforgalom a Dunán
 - élővilág: nutriák, hódok, kócsagok, gémek, récék, darvak, teknősök, őzek
 
@@ -59,6 +59,8 @@ A fényképek és a rajzok csak mintául, méretvételre szolgáltak, egyik sinc
 - Élővilág: [nutriák Tatán](https://stud.mater.uni-mate.hu/13217/2/839472852.pdf), [a tatai Öreg-tó Natura 2000 terve](https://termeszetvedelem.hu/wp-content/uploads/2023/08/HUDI10006_Tatai_Oreg_to_tiszt_vegl_jovahagyott.pdf), [Tata környezetvédelmi programja](https://tata.hu/wp-content/uploads/2022/10/Tata-varos-kornyezetvedelmi-programja-2024-2029.pdf).
 - Dunaalmás: [a község honlapja](https://dunaalmas.hu/index.php/dunaalmas), [Műemlékem.hu](https://muemlekem.hu/muemlek/show/6149); fényképek a Wikimedia Commonsról: Szeder László (CC BY-SA 4.0), Pasztilla (CC BY-SA 4.0), Porbóllett (CC BY-SA 3.0 és 4.0), a Bz motorvonat: Jan Pešula (CC0).
 - Neszmély: [katolikus templom](https://commons.wikimedia.org/wiki/Category:Church_of_the_Nativity_of_the_Virgin_Mary_in_Neszm%C3%A9ly), [református templom](https://commons.wikimedia.org/wiki/Category:Reformed_church_in_Neszm%C3%A9ly), [hajóskanzen](https://commons.wikimedia.org/wiki/Category:River_ship_exhibition_in_Neszm%C3%A9ly): Szeder László, Pasztilla, Lysippos, Vadaro (CC BY-SA 4.0), Kaboldy (CC BY-SA 3.0); a komp: [Petr Štefek](https://commons.wikimedia.org/wiki/File:Kompa_Radvan_nad_Dunajom_-_Neszmely.jpg) (CC BY 3.0); a pati szivattyútelep: [Szeder László](https://commons.wikimedia.org/wiki/File:Pat08.JPG) (CC BY-SA 4.0); hajóadatok: [Hajóregiszter](https://hajoregiszter.hu/).
+- Archív légifotó a Cseke-tó, az Est mozi és Dunaalmás hegyoldalának méréséhez: a FÖMI, illetve a Lechner Tudásközpont 2011 és 2016 közötti állami ortofotói, az [OpenStreetMap magyar közösségének kiszolgálójáról](https://wiki.openstreetmap.org/wiki/Hungary/Ortofot%C3%B3k).
+- Est mozi: [a mozi története](https://estmozi.hu/a-mozi), [Tóváros mozitörténete](https://mozivilag.com/bejegyzes/tata-tovaros-mozitortenete-es-az-est-mozi).
 - Az Öreg-tó üzemi vízszintje: [Észak-dunántúli Vízügyi Igazgatóság](https://www.eduvizig.hu/eszak-dunantuli/vizgazdalkodas-vizszolgaltatas/vizkeszlet-gazdalkodas/felszini-vizeink/tavaink/tatai-oreg-to).
 
 ## Mennyire pontos?
@@ -71,6 +73,8 @@ Hangulatában Tata, nem pontos mása. Az utak, az épületek alaprajza és a tav
 - a vár belső oldalai, a kastély és az iskolák udvari homlokzatai, az új lakóházak és üzletek hátsó oldalai, kertjei;
 - a lakópark T10-es háza és a Fényes Park, amelyek látványtervek szerint készültek;
 - Dunaalmás és Neszmély házainak magassága és színe, a sziklafalak magassága, a benzinkút, a Duna partja és vízszintje, a hajók neve és a forgalom sűrűsége;
+- a Lilla út és a Hegyalja utca házainak homlokzata, a telekhatárok és a kerti tárgyak; a lángosozó kinézete, asztalai és parkolója;
+- az Est mozi magasságai, nézőtere és hátsó oldala, a Morris hátsó vége és bútorai;
 - az állatok pontos helye és száma, a sárkányhajók pályája és színei;
 - a Kálvária-domb szintjei, a székely kapu és a Kőfaragó-ház hátsó szárnyai;
 - a Színes Iskola udvari tárgyainak pontos helye;
