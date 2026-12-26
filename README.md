@@ -1,26 +1,32 @@
 # Tata vadlúdszemmel
 
-Böngészőben futó 3D Tata és környéke, amelyet vadlúdként lehet bejárni: évszakok, napszakok, időjárás, telelő ludak, vár, tavak, utcák.
+Böngészőben futó 3D Tata és környéke, amelyet vadlúdként lehet bejárni: évszakok, napszakok, időjárás, telelő ludak, vár, tavak, utcák, északon Dunaalmás, Neszmély és a Duna.
 
 **Játék:** https://petik3.github.io/tata-vadlud/
 
-Számítógépen és telefonon is fut, WebGL2 kell hozzá (gépen a Chrome ajánlott). Telefonon érintéssel irányítható, könnyített látvánnyal. Magyarul és angolul is használható. Az első betöltés körülbelül 12 MB.
+Számítógépen és telefonon is fut, WebGL2 kell hozzá (gépen a Chrome ajánlott). Telefonon érintéssel irányítható, könnyített látvánnyal. Magyarul és angolul is használható. Az első betöltés körülbelül 15 MB.
 
 Ez a tároló a kész, lefordított játékot tartalmazza.
 
 ## Részletesen kidolgozott helyek
 
-- a vár, az Öreg-tó és Tóváros utcái
+- a vár a híddal és a palotával, a Cifra-malom, az Esterházy-kastély és a lovarda, az Öreg-tó
+- Tóváros utcái, a Művelődési Központ, a Vaszary János iskola két épülete udvarral
+- az Ady Endre utca eleje: bíróság, könyvtár, üzletek, Kapucinus templom
 - Kossuth tér: városháza, Nagytemplom, Fellner Jakab szobra, a tér műemlék házai
 - Kálvária-domb: sziklafal és kőfejtőudvar, Fellner Jakab kilátó, kápolna, keresztek, Kőfaragó-ház
-- a Cseke-tó környéke: Olimpiai Edzőtábor, játszótér, Angolkert, Malomkert
+- a Cseke-tó környéke: Olimpiai Edzőtábor, játszótér, Angolkert, Malomkert; nyáron sárkányhajók az Öreg-tavon
 - Harangláb, Turul, Ranzinger Vince kilátó
-- Színes Iskola és a Fényes fasor
-- bevásárlónegyed az Új út és a Május 1. út között, Tesco
+- Színes Iskola az óvodások játszóterével, Fényes fasor, Baji-vízfolyás, Fényes Lakópark
+- bevásárlónegyed az Új út és a Május 1. út között a Meridián üzletházzal, Piac tér, Tesco
 - Bacsó Béla lakótelep, a Szent István utca és a Gesztenye fasor társasházai
 - vasútállomás: felvételi épület, peronok, gyaloghíd, sínek
-- a Jázmin utca vége: Castanea gyógyszertár, a volt Jázmin bisztró
+- a Zsigmond és a Jázmin utca sarkának üzletei, a Jázmin utca vége a Castanea gyógyszertárral
+- Gesztenye fasor: a Geszti Fagyizó és Kávézó a szomszédos házakkal, kerítésekkel, fákkal
 - Fényes fürdő, Fényes tanösvény, Klapka György laktanya
+- Dunaalmás: a két templom, a Nagymalom, a kőfejtők, a Kőpite, a Dávid-kilátó
+- Neszmély: a két templom, a hajóskanzen és a Dunai komp; hajóforgalom a Dunán
+- élővilág: nutriák, hódok, kócsagok, gémek, récék, darvak, teknősök, őzek
 
 ## Források
 
@@ -28,18 +34,32 @@ Ez a tároló a kész, lefordított játékot tartalmazza.
 - Domborzat: [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/)
 - Utcai fényképek a házak felméréséhez: [Panoramax](https://panoramax.fr), SIDLER22 képei, CC BY-SA 4.0. Ezek alapján 417 tóvárosi ház leírása és további 13 épület falszíne készült.
 
-A fényképek csak mintául szolgáltak, egyik sincs benne a játékban:
+A fényképek és a rajzok csak mintául, méretvételre szolgáltak, egyik sincs benne a játékban:
 
 - Színes Iskola: helyszíni fényképek és Globetrotter19 felvétele (Wikimedia Commons, CC BY-SA 3.0).
 - Harangláb: József Süveg, MZSVKTATA, szabadoszoltan, emerico (Wikimedia Commons, CC BY-SA 3.0 és 2.5).
 - Turul: Gajárszki László, Eli Duke (CC BY-SA 2.0), Pasztilla (CC BY-SA 4.0), Sztudva Gyöngyi, Lucid Dreamer24 (CC BY-SA 3.0), Wikimedia Commons.
 - Ranzinger Vince kilátó: Globetrotter19 (CC BY-SA 3.0), Medit71 (CC BY-SA 4.0), Wikimedia Commons.
 - Vasútállomás: a Wikimedia Commons [Main building of Tata train station](https://commons.wikimedia.org/wiki/Category:Main_building_of_Tata_train_station) gyűjteményének képei.
+- Geszti Fagyizó: Panoramax-utcaképek (SIDLER22, CC BY-SA 4.0); a cím és a név egyeztetése: [Top-Rated.Online](https://www.top-rated.online/cities/Tata/place/p/10532340/Geszti+Fagyiz%C3%B3+%C3%A9s+K%C3%A1v%C3%A9z%C3%B3), [nyitva.hu](https://nyitva.hu/tata/geszti-fagyiz%C3%B3-%C3%A9s-k%C3%A1v%C3%A9z%C3%B3-358185).
 - Jázmin utca: a gyógyszertár [cégadatai](https://www.emis.cn/php/company-profile/HU/Castanea_Patika_Bt_en_3218343.html), a [Jázmin étterem és bisztró](https://ke.hu.museum-digital.org/pdf/object/646055.pdf?lang=hu) múzeumi adatlapja.
 - Bevásárlónegyed és Tesco: [SPAR International](https://spar-international.com/news/interspar-hypermarket-opens-in-tata-hungary/), [Magyar Építők 2019](https://magyarepitok.hu/mi-epul/2019/06/atadtak-a-spar-kulonleges-faszerkezettel-epitett-aruhazat) és [2018](https://magyarepitok.hu/aktualis/2018/07/igy-epul-fel-tata-uj-nyolcezer-negyzetmeteres-aruhaza), [az új városi piac építése](https://arhiv.tata.hu/19571/megkezdodott_az_uj_varosi_piac_epitese), [Kemma a piacról](https://www.kemma.hu/helyi-kozelet/2020/06/megnyilt-tatan-az-uj-varosi-piac), [tata.hu a körforgalomról](https://tata.hu/megnyitottak-az-uj-uti-korforgalmat/).
 - Kossuth tér: Wikimedia Commons-felvételek; a város Fellner 300 füzete és az [Angolpark rehabilitációs terve](https://arhiv.tata.hu/system/files/angolpark_rehab_100622.pdf).
 - Cseke-tó: [Malomkert](https://www.hellotata.hu/malomkert-malomtorteneti-elmenypark/) és [terve](https://arhiv.tata.hu/system/files/malomkert_honlap.pdf), [Angolkert-dolgozat](https://stud.mater.uni-mate.hu/10863/1/835466915.pdf), [az edzőtábor 1965-ben](https://ke.hu.museum-digital.org/object/647895) (Nényei Előd, CC BY-NC-SA), [konditerem](https://infostart.hu/sport/2013/03/12/uj-konditerem-a-tatai-edzotaborban-550913), [stadion](https://www.magyarfutball.hu/en/stadion/973), Wikimedia Commons-felvételek.
 - Kálvária-domb: [Kőfaragó-ház](https://visittata.com/news/details/35-megujult-tatan-a-kofarago-haz) és [átadása](https://www.kemma.hu/helyi-kozelet/2022/11/tata-uj-turisztikai-kozpontja-lehet-az-atadott-kofarago-haz-fotok), [Kálvária-domb](https://kirandulastervezo.hu/latnivalo/tata/kalvaria-domb), [természetvédelmi terület](https://www.dunaipoly.hu/en/places/protected-areas/nature-reserves/tata-kalvaria-hill), múzeumi képek [1964-ből](https://ke.hu.museum-digital.org/object/647548) és [1968-ból](https://ke.hu.museum-digital.org/object/646343) (Nényei Előd), Wikimedia Commons-felvételek.
+- Vár: Wikimedia Commons, [Castle (Tata)](https://commons.wikimedia.org/wiki/Category:Castle_(Tata)): Globetrotter19, Oliv0 és Élisabeth Clary, Lajos82 (CC BY-SA 3.0), Móricz Zsigmond Városi Könyvtár (CC BY 3.0), Joxy (CC BY 2.5), Civertan.
+- Cifra-malom: [felmérési rajzok](https://epiteszforum.hu/cifra-nota-cifra-malom-a-tatai-cifra-malom-atalakitasi-terve); fényképek: [Cifra Mill in Tata](https://commons.wikimedia.org/wiki/Category:Cifra_Mill_in_Tata), Globetrotter19 (CC BY-SA 3.0), Antal Dániel, szabadoszoltan, Glanthor Reviol, emerico (CC BY-SA 2.5).
+- Kastély és lovarda: Építészfórum ([a felújítás](https://epiteszforum.hu/egy-megmentett-karakter--a-tatai-esterhazy-kastely-felujitasa), [az újjászületés](https://epiteszforum.hu/a-tatai-esterhazy-kastely-ujjaszuletese), [a lovarda](https://epiteszforum.hu/a-tatai-esterhazy-lovarda-ujjaszuletese)), [NÖF-füzet](https://nof.hu/wp-content/uploads/2021/02/MUEMLEK_TATA_Magazin_19x24cm_0120.pdf), [Esterházy mansion, Tata](https://commons.wikimedia.org/wiki/Category:Esterh%C3%A1zy_mansion,_Tata).
+- Művelődési Központ és könyvtár: [a Tata Szíve pályázat terve](https://epiteszforum.hu/kapcsolatteremtes-es-atjarhatosag--a-value4real-dijazott-terve-a-tata-szive-palyazaton) és [műszaki leírása](https://tata.hu/wp-content/uploads/2022/06/UPM_231130_Tata-Szive-MT_korr_vegleges.pdf), [fénykép](https://commons.wikimedia.org/wiki/File:Community_center._-_Tata,_Hungary.JPG) (Globetrotter19, CC BY-SA 3.0), [a Magyary Ház átadása](https://tata.hu/befejezodott-a-magyary-haz-epitese-kezdodhet-a-magyary-zoltan-tudaskozpont-es-konyvtar-berendezese/).
+- Google Utcakép: a Művelődési Központnál, a Meridián üzletháznál és a Piac téren néhány képernyőképet megnéztünk, hogy mi hol áll. Méretet nem vettünk le róluk, és a játékban nincsenek benne.
+- Ady Endre utca: [1977-es utcaképek](https://commons.wikimedia.org/wiki/File:Tata,_Ady_Endre_utca,_a_Sz%C3%B6v%C5%91n%C5%91_c%C3%ADm%C5%B1_szobor_(id._Kall%C3%B3_Viktor,_1977.)._Fortepan_99430.jpg) (Fortepan / UVATERV, CC BY-SA 3.0), Kapucinus templom: [MZSVKTATA](https://commons.wikimedia.org/wiki/File:Kapucinus_templom_-_Tata.jpg) (CC BY-SA 3.0) és [Móricz Zsigmond Városi Könyvtár](https://commons.wikimedia.org/wiki/File:Kapucinus_templom.JPG) (CC BY 3.0).
+- Zsigmond utcai bolt: [Globetrotter19](https://commons.wikimedia.org/wiki/File:Bolt._-_Tata,_Zsigmond_utca.JPG) (CC BY-SA 3.0). Iskolák: [a Jázmin utcai épület múzeumi adatlapja](https://ke.hu.museum-digital.org/pdf/object/646920.pdf?lang=hu), [a Vaszary iskola felújítása](https://www.penzcentrum.hu/hellovidek/20210512/hatalmas-beruhazas-tatan-milliardokbol-ujitjak-fel-a-110-eves-altalanos-iskolat-1170108), [a Színes Iskola honlapja](https://www.szines-iskola.hu/).
+- Lakópark: a beruházók oldalai ([Fényes Lakópark](https://fenyeslakopark.hu/megvalosult-projektek.html), [Fényes Park](https://fenyespark.hu/galleria/)).
+- Edzőtábor és sárkányhajók: [olimpiai emlékmű](https://www.kozterkep.hu/23135/olimpiai-emlekmu), [a tábor a megyei értéktárban](https://tata.hu/mindennapok/ertekeink/ertektar-2/megyei-ertektar/tatai-edzotabor/), [tatai sárkányhajó](https://oregtotata.hu/index.php/szolgaltatok/tatai-sarkanyhajo), [Tatai Hódy](http://www.tataihody.hu/berles.html); fényképek: Rákász Mihály ([2007](https://commons.wikimedia.org/wiki/File:Tatas%C3%A1rk%C3%A1nyhaj%C3%B3_003.jpg), [2008](https://commons.wikimedia.org/wiki/File:S%C3%A1rk%C3%A1nyhaj%C3%B3_(Tata).jpg), közkincs), [Civertan](https://commons.wikimedia.org/wiki/File:Tata_%C3%9Aj_Kajakh%C3%A1z_%C3%A9s_%C3%96koturisztikai_K%C3%B6zpont.jpg) (CC BY-SA 4.0).
+- Élővilág: [nutriák Tatán](https://stud.mater.uni-mate.hu/13217/2/839472852.pdf), [a tatai Öreg-tó Natura 2000 terve](https://termeszetvedelem.hu/wp-content/uploads/2023/08/HUDI10006_Tatai_Oreg_to_tiszt_vegl_jovahagyott.pdf), [Tata környezetvédelmi programja](https://tata.hu/wp-content/uploads/2022/10/Tata-varos-kornyezetvedelmi-programja-2024-2029.pdf).
+- Dunaalmás: [a község honlapja](https://dunaalmas.hu/index.php/dunaalmas), [Műemlékem.hu](https://muemlekem.hu/muemlek/show/6149); fényképek a Wikimedia Commonsról: Szeder László (CC BY-SA 4.0), Pasztilla (CC BY-SA 4.0), Porbóllett (CC BY-SA 3.0 és 4.0), a Bz motorvonat: Jan Pešula (CC0).
+- Neszmély: [katolikus templom](https://commons.wikimedia.org/wiki/Category:Church_of_the_Nativity_of_the_Virgin_Mary_in_Neszm%C3%A9ly), [református templom](https://commons.wikimedia.org/wiki/Category:Reformed_church_in_Neszm%C3%A9ly), [hajóskanzen](https://commons.wikimedia.org/wiki/Category:River_ship_exhibition_in_Neszm%C3%A9ly): Szeder László, Pasztilla, Lysippos, Vadaro (CC BY-SA 4.0), Kaboldy (CC BY-SA 3.0); a komp: [Petr Štefek](https://commons.wikimedia.org/wiki/File:Kompa_Radvan_nad_Dunajom_-_Neszmely.jpg) (CC BY 3.0); a pati szivattyútelep: [Szeder László](https://commons.wikimedia.org/wiki/File:Pat08.JPG) (CC BY-SA 4.0); hajóadatok: [Hajóregiszter](https://hajoregiszter.hu/).
+- Az Öreg-tó üzemi vízszintje: [Észak-dunántúli Vízügyi Igazgatóság](https://www.eduvizig.hu/eszak-dunantuli/vizgazdalkodas-vizszolgaltatas/vizkeszlet-gazdalkodas/felszini-vizeink/tavaink/tatai-oreg-to).
 
 ## Mennyire pontos?
 
@@ -47,9 +67,14 @@ Hangulatában Tata, nem pontos mása. Az utak, az épületek alaprajza és a tav
 
 - a Tesco homlokzatának apróbb részletei, a cégtáblák és az autók helye a bevásárlónegyedben;
 - a Nagytemplom és a városháza magassága, a Kossuth téri házak hátsó szárnyai;
-- az edzőtábor csarnokainak, a játszótérnek és a kondiparknak a kinézete, a teniszpályák elrendezése;
+- az edzőtábor több csarnokának, kis épületeinek és a játszótérnek a kinézete (az olimpiai karikák védett jelképek, ezért hiányoznak);
+- a vár belső oldalai, a kastély és az iskolák udvari homlokzatai, az új lakóházak és üzletek hátsó oldalai, kertjei;
+- a lakópark T10-es háza és a Fényes Park, amelyek látványtervek szerint készültek;
+- Dunaalmás és Neszmély házainak magassága és színe, a sziklafalak magassága, a benzinkút, a Duna partja és vízszintje, a hajók neve és a forgalom sűrűsége;
+- az állatok pontos helye és száma, a sárkányhajók pályája és színei;
 - a Kálvária-domb szintjei, a székely kapu és a Kőfaragó-ház hátsó szárnyai;
 - a Színes Iskola udvari tárgyainak pontos helye;
 - a lakótelep déli és északi házainak (66/12–66/20.), a tiszti szállónak és a pontházak bejárati oldalának kinézete, a Gesztenye fasor 20–34. és a 47.;
+- a Geszti Fagyizó hátsó homlokzata, udvara és a nyitott pult belseje;
 - a vasúti peronok berendezésének pontos helye és a gyaloghíd méretei;
 - a Klapka György laktanya épületeinek kinézete és a járművek helye.
