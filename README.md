@@ -4,7 +4,7 @@ Böngészőben futó 3D Tata és környéke, amelyet vadlúdként lehet bejárni
 
 **Játék:** https://petik3.github.io/tata-vadlud/
 
-Számítógépen és telefonon is fut, WebGL2 kell hozzá (gépen a Chrome ajánlott). Telefonon érintéssel irányítható, könnyített látvánnyal. Magyarul és angolul is használható. Az első betöltés körülbelül 15 MB.
+Számítógépen és telefonon is fut, WebGL2 kell hozzá (gépen a Chrome ajánlott). A látványt magától a géphez igazítja: gyengébb, beépített grafikájú laptopon könnyebb képet rajzol. A menü Grafika sorában kézzel is választható a Magas, a Közepes és az Alacsony fokozat. Telefonon érintéssel irányítható, könnyített látvánnyal. Magyarul és angolul is használható. Az első betöltés körülbelül 15 MB.
 
 Ez a tároló a kész, lefordított játékot tartalmazza.
 
