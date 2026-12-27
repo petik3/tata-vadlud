@@ -4,7 +4,7 @@ Böngészőben futó 3D Tata és környéke, amelyet vadlúdként lehet bejárni
 
 **Játék:** https://petik3.github.io/tata-vadlud/
 
-Számítógépen és telefonon is fut, WebGL2 kell hozzá (gépen a Chrome ajánlott). A látványt magától a géphez igazítja: gyengébb, beépített grafikájú laptopon könnyebb képet rajzol. A menü Grafika sorában kézzel is választható a Magas, a Közepes és az Alacsony fokozat. Telefonon érintéssel irányítható, könnyített látvánnyal. Magyarul és angolul is használható. Az első betöltés körülbelül 15 MB.
+Számítógépen és telefonon is fut, WebGL2 kell hozzá (gépen a Chrome ajánlott). A látványt magától a géphez igazítja: gyengébb, beépített grafikájú laptopon könnyebb képet rajzol. A menü Grafika sorában kézzel is választható a Magas, a Közepes és az Alacsony fokozat. Telefonon érintéssel irányítható, könnyített látvánnyal. Magyarul és angolul is használható. Az első betöltés körülbelül 10 MB.
 
 Ez a tároló a kész, lefordított játékot tartalmazza.
 
@@ -14,6 +14,7 @@ Ez a tároló a kész, lefordított játékot tartalmazza.
 - Tóváros utcái (a Dornyai Béla utca saját videó alapján, házról házra), a Művelődési Központ, a Vaszary János iskola két épülete udvarral
 - az Ady Endre utca: bíróság, könyvtár, üzletek, Kapucinus templom, Est mozi, Hotel Kristály, Kormányhivatal, SPAR; mellette az Egység utca panelházai
 - a nagy körforgalom és a Május 1. út tömbházai, a Bartók Béla utcai lakótelep, két óvoda, a Talentum iskola, a Gyöngyház és az Új út eleje
+- a Kőkúti Általános Iskola tornateremmel és tanuszodával, a Güntner Aréna a sportsátorral, a Május 1. út 41–59. és a Komáromi utca 18–22. társasházai a játszótérrel, mellettük a Kismosó-patak és a tanösvénye
 - az Öreg-tó tóvárosi partja: Feszty–Ugron-villa, malmok, villák, Új Kajakház, panziók, stégek, sétány, a kis park a kupolás pavilonnal; az Építők parkja játszóterekkel és sportpályákkal
 - Hotel Kiss a kertjével és a mögötte álló két házzal
 - Kossuth tér: városháza, Nagytemplom, Fellner Jakab szobra, a tér műemlék házai
@@ -33,7 +34,7 @@ Ez a tároló a kész, lefordított játékot tartalmazza.
 
 ## Források
 
-- Térképadat: © [OpenStreetMap közreműködők](https://www.openstreetmap.org/copyright), ODbL. A `data/tata2.dat` ebből származó adatbázis, amely szintén az [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) feltételei szerint használható.
+- Térképadat: © [OpenStreetMap közreműködők](https://www.openstreetmap.org/copyright), ODbL. A `data/tata3.dat` ebből származó adatbázis, amely szintén az [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) feltételei szerint használható.
 - Domborzat: [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/)
 - Utcai fényképek a házak felméréséhez: [Panoramax](https://panoramax.fr), SIDLER22 képei, CC BY-SA 4.0. Ezek alapján 417 tóvárosi ház leírása és további 13 épület falszíne készült.
 
@@ -59,6 +60,7 @@ A fényképek és a rajzok csak mintául, méretvételre szolgáltak, egyik sinc
 - Zsigmond utcai bolt: [Globetrotter19](https://commons.wikimedia.org/wiki/File:Bolt._-_Tata,_Zsigmond_utca.JPG) (CC BY-SA 3.0). Iskolák: [a Jázmin utcai épület múzeumi adatlapja](https://ke.hu.museum-digital.org/pdf/object/646920.pdf?lang=hu), [a Vaszary iskola felújítása](https://www.penzcentrum.hu/hellovidek/20210512/hatalmas-beruhazas-tatan-milliardokbol-ujitjak-fel-a-110-eves-altalanos-iskolat-1170108), [a Színes Iskola honlapja](https://www.szines-iskola.hu/).
 - Hotel Kiss: [a szálloda honlapja](https://hotel-kiss.hu/), [tataprogram.hu](https://tataprogram.hu/), [szallasvadasz.hu](https://szallasvadasz.hu/).
 - Május 1. út, Bartók Béla utca, Új út: [Bartók Béla Óvoda](https://bartokovi.hu/galeria/), [Kincseskert Óvoda programja](https://tata.hu/wp-content/uploads/2022/05/Kincseskert-Pedagogiai-Program-2024.01.01.pdf), [Talentum iskola](https://www.talentum.hu/iskolank-tortenete-2/), [GYMtronic Tata](https://www.gymtronic.eu/tata/), [Gyöngy Élménypark](https://www.programturizmus.hu/partner-gyongy-elmenypark.html), [dolgozat a Bartók-lakótelepről](https://stud.mater.uni-mate.hu/13558/1/876084054.pdf).
+- Kőkúti Általános Iskola, Güntner Aréna, Május 1. út 41–59.: Panoramax-utcaképek (SIDLER22, CC BY-SA 4.0, 2025), [az iskola története](https://hu.wikipedia.org/wiki/K%C5%91k%C3%BAti_%C3%81ltal%C3%A1nos_Iskola_(Tata)), [honlapja](https://kokuti.hu/), [tanuszodája](https://kokuti.hu/koszonto/kapcsolat/tanuszoda/) és [adatlapja](https://mindenkinekbecsengettek.hu/intezmeny-adatlap/kokuti-altalanos-iskola.html), [az iskola játszótere](https://www.kemma.hu/helyi-kozelet/2026/07/kokuti-iskola-jatszotere-fejlesztes-eloterjesztes-tata), [az aréna oldala](https://tata.hu/mindennapok/sport/letesitmenyek/guntner-arena-varosi-sportcsarnok/) és [megnyitása](https://arhiv.tata.hu/16214/megnyitotta_kapuit_tata_uj_sportcsarnoka).
 - Hotel Kristály, Kormányhivatal, SPAR, Miklós malom: [a szálló homlokzata](https://commons.wikimedia.org/wiki/File:Kristaly_imperial_homlokzat.jpg) (Tatatraveller, CC BY-SA 4.0), [a szálló 2009-ben](https://commons.wikimedia.org/wiki/File:Tata_Hotel_Kristaly_01.jpg) (József Süveg, CC BY-SA 4.0), [Miklós malom](https://commons.wikimedia.org/wiki/File:Mikl%C3%B3s_malom_(6392._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k).jpg) (emerico, CC BY-SA 2.5), [Ady Endre utca](https://hu.wikipedia.org/wiki/Ady_Endre_utca_(Tata)), [az első magyar SPAR](https://www.penzcentrum.hu/vasarlas/20210603/30-eves-a-spar-magyarorszagon-mutatjuk-hogy-nezett-ki-az-elso-uzlet-1115125) és [felújítása](https://trademagazin.hu/en/megujult-az-elso-hazai-spar-uzlet), [a kormányablak címe](https://kormanyhivatalok.hu/kormanyhivatalok/komarom-esztergom/megye/kormanyablak/tata-2890).
 - Az Öreg-tó Ady Endre utca felőli partja és az Építők parkja: Panoramax-utcaképek (SIDLER22, CC BY-SA 4.0, 2022 és 2025), [emléktáblák a Feszty–Ugron-villán](https://arhiv.tata.hu/17068/emlektablakat_avattak_tatan_dr_ugron_gabor_emleke_elott_tisztelegve), [az Építők parkja felújítása](https://arhiv.tata.hu/system/files/honlap_z%C3%B6ld%20varos.pdf), [Öreg-tó](https://hu.wikipedia.org/wiki/%C3%96reg-t%C3%B3).
 - Lakópark: a beruházók oldalai ([Fényes Lakópark](https://fenyeslakopark.hu/megvalosult-projektek.html), [Fényes Park](https://fenyespark.hu/galleria/)).
@@ -66,7 +68,7 @@ A fényképek és a rajzok csak mintául, méretvételre szolgáltak, egyik sinc
 - Élővilág: [nutriák Tatán](https://stud.mater.uni-mate.hu/13217/2/839472852.pdf), [a tatai Öreg-tó Natura 2000 terve](https://termeszetvedelem.hu/wp-content/uploads/2023/08/HUDI10006_Tatai_Oreg_to_tiszt_vegl_jovahagyott.pdf), [Tata környezetvédelmi programja](https://tata.hu/wp-content/uploads/2022/10/Tata-varos-kornyezetvedelmi-programja-2024-2029.pdf).
 - Dunaalmás: [a község honlapja](https://dunaalmas.hu/index.php/dunaalmas), [Műemlékem.hu](https://muemlekem.hu/muemlek/show/6149); fényképek a Wikimedia Commonsról: Szeder László (CC BY-SA 4.0), Pasztilla (CC BY-SA 4.0), Porbóllett (CC BY-SA 3.0 és 4.0), a Bz motorvonat: Jan Pešula (CC0).
 - Neszmély: [katolikus templom](https://commons.wikimedia.org/wiki/Category:Church_of_the_Nativity_of_the_Virgin_Mary_in_Neszm%C3%A9ly), [református templom](https://commons.wikimedia.org/wiki/Category:Reformed_church_in_Neszm%C3%A9ly), [hajóskanzen](https://commons.wikimedia.org/wiki/Category:River_ship_exhibition_in_Neszm%C3%A9ly): Szeder László, Pasztilla, Lysippos, Vadaro (CC BY-SA 4.0), Kaboldy (CC BY-SA 3.0); a komp: [Petr Štefek](https://commons.wikimedia.org/wiki/File:Kompa_Radvan_nad_Dunajom_-_Neszmely.jpg) (CC BY 3.0); a pati szivattyútelep: [Szeder László](https://commons.wikimedia.org/wiki/File:Pat08.JPG) (CC BY-SA 4.0); hajóadatok: [Hajóregiszter](https://hajoregiszter.hu/).
-- Archív légifotó a Cseke-tó, az Est mozi, a Dornyai Béla utca, a Hotel Kiss, a Május 1. út, az Egység utca, az Öreg-tó partja és Dunaalmás hegyoldalának méréséhez: a FÖMI, illetve a Lechner Tudásközpont 2011 és 2016 közötti állami ortofotói, az [OpenStreetMap magyar közösségének kiszolgálójáról](https://wiki.openstreetmap.org/wiki/Hungary/Ortofot%C3%B3k).
+- Archív légifotó a Cseke-tó, az Est mozi, a Dornyai Béla utca, a Hotel Kiss, a Május 1. út, a Kőkút köz, az Egység utca, az Öreg-tó partja és Dunaalmás hegyoldalának méréséhez: a FÖMI, illetve a Lechner Tudásközpont 2011 és 2016 közötti állami ortofotói, az [OpenStreetMap magyar közösségének kiszolgálójáról](https://wiki.openstreetmap.org/wiki/Hungary/Ortofot%C3%B3k).
 - Est mozi: [a mozi története](https://estmozi.hu/a-mozi), [Tóváros mozitörténete](https://mozivilag.com/bejegyzes/tata-tovaros-mozitortenete-es-az-est-mozi).
 - Az Öreg-tó üzemi vízszintje: [Észak-dunántúli Vízügyi Igazgatóság](https://www.eduvizig.hu/eszak-dunantuli/vizgazdalkodas-vizszolgaltatas/vizkeszlet-gazdalkodas/felszini-vizeink/tavaink/tatai-oreg-to).
 
@@ -84,6 +86,7 @@ Hangulatában Tata, nem pontos mása. Az utak, az épületek alaprajza és a tav
 - az Est mozi magasságai, nézőtere és hátsó oldala, a Morris hátsó vége és bútorai;
 - a Hotel Kiss belső udvara és hátsó ablakai, a mögötte álló zöld ház színe és ablakai;
 - a Gyöngyház, a Kincseskert Óvoda és a SPAR homlokzata, a tömbházak takart oldalai, a Hotel Kristály udvara;
+- a Kőkúti iskola tornatermének, déli szárnyának és uszodájának homlokzata, a Güntner Aréna keleti oldala, a Május 1. út 41–59. társasházainak hátsó oldala, a Komáromi utca 20–22., az udvarok és a játszóterek berendezése, a Kismosó-patak mélysége és növényzete;
 - a tóparti villák, vendéglők és társasházak hátsó oldala és kertje, a Malom, a Vágó és az Ady Endre utca házainak fala ott, ahol nincs szabad utcakép;
 - az Építők parkjában az eszközök pontos helye, a 2025-ben még épülő tóparti ház és malomtér kész külseje;
 - az állatok pontos helye és száma, a sárkányhajók pályája és színei;
