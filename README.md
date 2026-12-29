@@ -15,7 +15,15 @@ Ez a tároló a kész, lefordított játékot tartalmazza.
 - a vár a híddal és a palotával, a Cifra-malom, az Esterházy-kastély és a lovarda, az Öreg-tó
 - a Hajdú utca: a Vekker kávézó a teraszával, a Platán Pék a zöld kapuval és a mögötte húzódó udvarral, mindkét házsor, a Váralja utca 2. műemlék sarokháza
 - a Váralja utca 14–24. a cukrászdával, a vendéglővel és a lekerekített sarkú házzal
-- a Rákóczi utca mindkét házsora, a Fazekas utca eleje, a Tanoda tér sarokháza és a Kastély tér 1. az íves kapuval
+- a Rákóczi utca mindkét házsora, a Kastély tér 1. az íves kapuval
+- a Fazekas utca és a Kocsi utca végig, 110 egyenként felépített házzal, kapukkal, kerítésekkel; a Fekete út torkolata a gyalogos-szigettel
+- a Tanoda tér tizenkét háza, a sportcsarnok és a volt piarista rendház, benne a Peron Music Club
+- éttermek: Pizzalab, Földes étterem, Pizza Corner, Alfa Vendéglő; Barta Kávéház és Cukrászda a Sport utcában
+- Hotel Gottwald a Fekete úton, medencés kerttel
+- Tata mind a hét gyógyszertára, saját csoportban a kezdőlapon: Tóvárosi, Angyal, Capricornus, Castanea, Kulcspatika, Sanitas, Városi
+- a Lidl környéke: a Május 1. út és a Váralja utca kereszteződése, a híd, bútorbolt, benzinkút, autómosó, Príma
+- Farmunk, Baj és Vértesszőlős között: két tó, faházak, jurta, 34 szabadon járó állat
+- a Vértesszőlős és az Almásfüzitő felé vezető út két felüljárója a vasút fölött
 - a Hősök tere: a volt zsinagóga és a Szent Erzsébet Szakkórház
 - a Penny a parkolójával, a Stransky János utca tornyos üzletsora, a Keszthelyi úti cukrászda és az út menti társasházak
 - a Platán étterem környéke: a vár tó felőli kapuja a zsilipes híddal és a romfalakkal, a vízben álló Keresztelő Szent János-szobor, az 1780-as években ültetett öreg platán ágról ágra; az Angolkertben a Lebegő platán, Az Év Fája 2022
@@ -30,7 +38,7 @@ Ez a tároló a kész, lefordított játékot tartalmazza.
 - a Malom és Kacsa vendéglő terasza és kertje, a malmok tere, a Mona Lisa söröző és a Tópart utca házsora; a sárkányhajó-bázis két csónakházzal és stégekkel
 - Hotel Kiss a kertjével és a mögötte álló két házzal
 - Kossuth tér: városháza, Nagytemplom, Fellner Jakab szobra, a tér műemlék házai
-- Kálvária-domb: sziklafal és kőfejtőudvar, Fellner Jakab kilátó, kápolna, keresztek, Kőfaragó-ház
+- Kálvária-domb: sziklafal és kőfejtőudvar, Fellner Jakab kilátó, kápolna, keresztek, a fényképekről újramért Kőfaragó-ház a kockaköves utcaszakasszal
 - a Cseke-tó környéke: Olimpiai Edzőtábor, játszótér, Angolkert, Malomkert, a Morris a Szamár vendéglő; a tó körüli ligetben közel 3800 fa a valódi helyén; nyáron sárkányhajók az Öreg-tavon
 - Harangláb, Turul, Ranzinger Vince kilátó
 - Színes Iskola az óvodások játszóterével, Fényes fasor, Baji-vízfolyás, Fényes Lakópark
@@ -93,6 +101,12 @@ A fényképek és a rajzok csak mintául, méretvételre szolgáltak, egyik sinc
 - Kalóz Fregatt: Mapillary-utcaképek (grin, istefanos, vst, CC BY-SA 4.0, 2015–2022) és Panoramax (SIDLER22, CC BY-SA 4.0, 2025. április).
 - Üzletsor a Lidllel szemben: saját fénykép és Mapillary-utcaképek (geox123, CC BY-SA 4.0, 2019. július).
 - Nepomucenus-malom: Pasztilla aka Attila Terbócs (CC BY-SA 4.0, 2021 és 2023), Wikimedia Commons ([gyűjtemény](https://commons.wikimedia.org/wiki/Category:Nepomucenus_Mill_in_Tata)).
+- Fazekas utca, Kocsi utca, Tanoda tér, a Lidl környéke, Barta cukrászda, Földes étterem, Pizza Corner, Alfa Vendéglő: Panoramax-utcaképek (SIDLER22, CC BY-SA 4.0, 2025. március–július). Hotel Gottwald: Panoramax (vasony, CC BY-SA 4.0, 2024. június), [a szálloda honlapja](https://gottwald.hu/).
+- Tóvárosi Gyógyszertár és környéke: Mapillary-utcaképek (SIDLER22, CC BY-SA 4.0, 2025. március). A gyógyszertárak lajstroma: [orvosok.hu](https://www.orvosok.hu/gyogyszertar/tata/), [patikaradar.hu](https://www.patikaradar.hu/patikak/telepulesek/tata/); az Angyal Patika [nyilvános oldala](https://www.facebook.com/AngyalPatika/), csak megnézve.
+- Pizzalab: Mapillary-utcaképek (utvonalfelmeresek, istefanos, CC BY-SA 4.0, 2015, 2018); [az étterem honlapja](https://www.pizzalabtata.hu/), csak megnézve.
+- Tanoda tér és a sportcsarnok: Globetrotter19 (Wikimedia Commons, CC BY-SA 3.0, 2015), [Tanoda tér](https://hu.wikipedia.org/wiki/Tanoda_t%C3%A9r_(Tata)); [Peron Music](https://peronmusic.hu/koncertek/), [a város oldala a tehetségközpontról](https://tata.hu/mindennapok/oktatas-neveles/muveszeti-oktatas/peron-music-konnyuzenei-tehetseggondozo-es-kepzo-kozpont/).
+- Farmunk: a farm nyilvános bemutatkozásai ([campercontact.com](https://www.campercontact.com), [park4night.com](https://park4night.com)), a képek csak megnézve.
+- Felüljárók: Mapillary-utcaképek (geox123, 2019. július; istefanos, 2018. február; CC BY-SA 4.0).
 - Trambulin Fejlesztőház, Malom és Kacsa, Mona Lisa, Tópart utca: Panoramax-utcaképek (SIDLER22, CC BY-SA 4.0, 2025).
 - Új út: Globetrotter19 képei (CC BY-SA 3.0): [Jávorka iskola](https://commons.wikimedia.org/wiki/File:J%C3%A1vorka_Szakk%C3%A9pz%C5%91_Iskola_%C3%A9s_Koll%C3%A9gium._-_Tata,_%C3%9Aj_%C3%BAt.JPG), [hidak a csatorna felett](https://commons.wikimedia.org/wiki/File:H%C3%ADdak_az_%C3%9Aj_%C3%BAti_csatorna_felett_-_Kom%C3%A1rom-Esztergom_megye,_Tata.JPG), [a csatorna a Piac térnél](https://commons.wikimedia.org/wiki/File:Az_%C3%9Aj_%C3%BAti_csatorna_a_Piac_t%C3%A9r_k%C3%B6zel%C3%A9ben_-_Tata.JPG); Panoramax-utcaképek (SIDLER22, CC BY-SA 4.0, 2025); [a Jávorka története](https://hu.wikipedia.org/wiki/KASzC_J%C3%A1vorka_S%C3%A1ndor_Mez%C5%91gazdas%C3%A1gi_%C3%A9s_%C3%89lelmiszeripari_Technikum,_Szakk%C3%A9pz%C5%91_Iskola_%C3%A9s_Koll%C3%A9gium_(Tata)), [az Új úti iskola játszótere](https://tata.hu/korszeru-jatszoter-epult-az-uj-uti-iskolaban/), [Buddha Gym](https://www.programturizmus.hu/partner-buddha-gym-sportkozpont.html).
 - Benzinkutak: a két hálózat színei Globetrotter19 képei szerint ([Baja](https://commons.wikimedia.org/wiki/File:MOL_Tankstelle,_2023_Baja.jpg), [Kiskőrös](https://commons.wikimedia.org/wiki/File:D%C3%B3zsa_Stra%C3%9Fe,_OMV_Tankstelle,_2021_Kisk%C5%91r%C3%B6s.jpg), CC BY-SA 3.0).
@@ -135,9 +149,16 @@ Hangulatában Tata, nem pontos mása. Az utak, az épületek alaprajza és a tav
 - a benzinkutak homlokzata és a kútoszlopok helye (a cégek jele és az árak szándékosan hiányoznak), az ételudvar bódéinak hátsó oldala, bútorai, és hogy a bódék ma is a régi helyükön állnak-e;
 - a sárkányhajó-bázis csónakházainak homlokzata, az újabbnak a teljes alakja, az udvar berendezése;
 - a tóparti villák, vendéglők és társasházak hátsó oldala és kertje, a Malom, a Vágó és az Ady Endre utca házainak fala ott, ahol nincs szabad utcakép;
+- a Fazekas és a Kocsi utca házainak udvari oldala és hátsó épületei; néhány udvar mélyén álló ház általános maradt;
+- a Peron bejárata, cégére és asztalai, a sportcsarnok tó felőli oldala, a Tanoda tér házainak magassága;
+- a Pizzalab homlokzata, teteje és terasza (nincs róla szabad fénykép), a többi étterem udvari oldala, a Barta cukrászda hátsó szárnya és bútorai;
+- a Hotel Gottwald homlokzatai a bejárati oldal kivételével, a mellette álló, épülőként jelölt tömb;
+- az Angyal Patika méretei és oldalai, a Tóvárosi Gyógyszertár udvari oldala, a Kulcspatika feliratának helye a Tescóban;
+- a Lidl mögötti két ház ablakai és bejárata;
+- a Farmunk épületeinek mérete és helye, az állatok száma; a felüljárók magassága, tartói és pillérei;
 - az Építők parkjában az eszközök pontos helye, a 2025-ben még épülő tóparti ház és malomtér kész külseje;
 - az állatok pontos helye és száma, a sárkányhajók pályája és színei;
-- a Kálvária-domb szintjei, a székely kapu és a Kőfaragó-ház hátsó szárnyai;
+- a Kálvária-domb szintjei, a székely kapu és a Kőfaragó-ház udvari oldalai;
 - a Színes Iskola udvari tárgyainak pontos helye;
 - a lakótelep déli és északi házainak (66/12–66/20.), a tiszti szállónak és a pontházak bejárati oldalának kinézete, a Gesztenye fasor 20–34. és a 47.;
 - a Geszti Fagyizó hátsó homlokzata, udvara és a nyitott pult belseje;
