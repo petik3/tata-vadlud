@@ -14,12 +14,16 @@ Ez a tároló a kész, lefordított játékot tartalmazza.
 
 - a vár a híddal és a palotával, a Cifra-malom, az Esterházy-kastély és a lovarda, az Öreg-tó
 - a Hajdú utca: a Vekker kávézó a teraszával, a Platán Pék a zöld kapuval és a mögötte húzódó udvarral, mindkét házsor, a Váralja utca 2. műemlék sarokháza
+- a Váralja utca 14–24. a cukrászdával, a vendéglővel és a lekerekített sarkú házzal
+- a Rákóczi utca mindkét házsora, a Fazekas utca eleje, a Tanoda tér sarokháza és a Kastély tér 1. az íves kapuval
+- a Hősök tere: a volt zsinagóga és a Szent Erzsébet Szakkórház
 - a Penny a parkolójával, a Stransky János utca tornyos üzletsora, a Keszthelyi úti cukrászda és az út menti társasházak
 - a Platán étterem környéke: a vár tó felőli kapuja a zsilipes híddal és a romfalakkal, a vízben álló Keresztelő Szent János-szobor, az 1780-as években ültetett öreg platán ágról ágra; az Angolkertben a Lebegő platán, Az Év Fája 2022
 - Tata minden iskolája és óvodája, saját csoportban a kezdőlapon: Vaszary, Kőkúti, Talentum, Színes, Új úti, Eötvös, Református gimnázium, Bláthy, Jávorka, a művészeti iskola, a volt piarista rendház és nyolc óvoda (az agostyáni kivételével)
 - Tóváros utcái (a Dornyai Béla utca, a Perényi utca a Hotel Kisstől a Zsigmond utcáig, a Zsigmond utca páratlan oldala és a Munkás utca nyugati oldala saját videó alapján, házról házra), a Művelődési Központ, a Vaszary János iskola két épülete udvarral
+- Tóváros nagy házai: a Kocsi utca tornyos sarokháza, az Agostyáni út eleje, a Kalóz Fregatt étterem, a Hotel Arnold, a Sport utca két háza, a Hattyúliget utca 22. és a mellette futó köz, a Kása-malom és a Nepomucenus-malom
 - az Ady Endre utca: bíróság, könyvtár, üzletek, Kapucinus templom, Est mozi, Hotel Kristály, Kormányhivatal, SPAR; mellette az Egység utca panelházai
-- a nagy körforgalom és a Május 1. út tömbházai, a Bartók Béla utcai lakótelep, két óvoda, a Talentum iskola és az Új út eleje; a Csapó utcában a Gyöngyház Játszóház, a Talentum gimnázium bejárata a fedett biciklitárolóval, az edzőterem és a DAL-TIM székháza
+- a nagy körforgalom a zöldségessel és a Május 1. út tömbházai a 24–36. számmal, a Bartók Béla utcai lakótelep, két óvoda, a Talentum iskola és az Új út eleje; a Csapó utcában a Gyöngyház Játszóház, a Talentum gimnázium bejárata a fedett biciklitárolóval, az edzőterem és a DAL-TIM székháza
 - a tatai autóbusz-állomás a kocsiállásokkal, a szigetekkel és a várakozó buszokkal
 - a Kőkúti Általános Iskola tornateremmel és tanuszodával, a Güntner Aréna a sportsátorral, a Május 1. út 41–59. és a Komáromi utca 18–22. társasházai a játszótérrel, mellettük a Kismosó-patak és a tanösvénye
 - az Öreg-tó tóvárosi partja: Feszty–Ugron-villa, malmok, villák, Új Kajakház, panziók, stégek, sétány, a kis park a kupolás pavilonnal; az Építők parkja játszóterekkel és sportpályákkal
@@ -34,7 +38,7 @@ Ez a tároló a kész, lefordított játékot tartalmazza.
 - az Új út: lakótelep az INTERSPAR után, irodaházak a piaccal szemben (itt van a Buddha Gym), az Új Úti Általános Iskola, a Jávorka Sándor iskola tangazdasággal, az út menti csatorna gyaloghidakkal
 - az Almási úti temető, a Trambulin Fejlesztőház és a szemközti tér a játszótérrel
 - a Vértesszőlősi út vége: két benzinkút és egy szerviztelep, mellettük az ételudvar a Fáklya utcában
-- bevásárlónegyed az Új út és a Május 1. út között a Meridián üzletházzal, Piac tér, Tesco
+- bevásárlónegyed az Új út és a Május 1. út között a Meridián üzletházzal, a Lidllel szemközti üzletsorral, Piac tér, Tesco
 - Bacsó Béla lakótelep, a Szent István utca és a Gesztenye fasor társasházai
 - vasútállomás: felvételi épület, peronok, gyaloghíd, sínek
 - a Zsigmond és a Jázmin utca sarkának üzletei, a Jázmin utca vége a Castanea gyógyszertárral
@@ -48,7 +52,7 @@ Ez a tároló a kész, lefordított játékot tartalmazza.
 
 - Térképadat: © [OpenStreetMap közreműködők](https://www.openstreetmap.org/copyright), ODbL. A `data/tata3.dat` ebből származó adatbázis, amely szintén az [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) feltételei szerint használható.
 - Domborzat: [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/)
-- Utcai fényképek a házak felméréséhez: [Panoramax](https://panoramax.fr), SIDLER22 képei, CC BY-SA 4.0. Ezek alapján 417 tóvárosi ház leírása és további 13 épület falszíne készült.
+- Utcai fényképek a házak felméréséhez: [Panoramax](https://panoramax.fr), SIDLER22 képei, CC BY-SA 4.0. Ezek alapján 417 tóvárosi ház leírása és további 13 épület falszíne készült, a 2025. márciusi és áprilisi képekről pedig a Fazekas utca, a Tanoda tér, a Kastély tér 1., a Kocsi utca eleje, a Május 1. út 24–36., a zöldséges és Tóváros nagy házai.
 
 A fényképek és a rajzok csak mintául, méretvételre szolgáltak, egyik sincs benne a játékban:
 
@@ -83,6 +87,12 @@ A fényképek és a rajzok csak mintául, méretvételre szolgáltak, egyik sinc
 - Hotel Kristály, Kormányhivatal, SPAR, Miklós malom: [a szálló homlokzata](https://commons.wikimedia.org/wiki/File:Kristaly_imperial_homlokzat.jpg) (Tatatraveller, CC BY-SA 4.0), [a szálló 2009-ben](https://commons.wikimedia.org/wiki/File:Tata_Hotel_Kristaly_01.jpg) (József Süveg, CC BY-SA 4.0), [Miklós malom](https://commons.wikimedia.org/wiki/File:Mikl%C3%B3s_malom_(6392._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k).jpg) (emerico, CC BY-SA 2.5), [Ady Endre utca](https://hu.wikipedia.org/wiki/Ady_Endre_utca_(Tata)), [az első magyar SPAR](https://www.penzcentrum.hu/vasarlas/20210603/30-eves-a-spar-magyarorszagon-mutatjuk-hogy-nezett-ki-az-elso-uzlet-1115125) és [felújítása](https://trademagazin.hu/en/megujult-az-elso-hazai-spar-uzlet), [a kormányablak címe](https://kormanyhivatalok.hu/kormanyhivatalok/komarom-esztergom/megye/kormanyablak/tata-2890).
 - Az Öreg-tó Ady Endre utca felőli partja és az Építők parkja: Panoramax-utcaképek (SIDLER22, CC BY-SA 4.0, 2022 és 2025), [emléktáblák a Feszty–Ugron-villán](https://arhiv.tata.hu/17068/emlektablakat_avattak_tatan_dr_ugron_gabor_emleke_elott_tisztelegve), [az Építők parkja felújítása](https://arhiv.tata.hu/system/files/honlap_z%C3%B6ld%20varos.pdf), [Öreg-tó](https://hu.wikipedia.org/wiki/%C3%96reg-t%C3%B3).
 - Berta-malom: [Műemlékem.hu](https://muemlekem.hu/muemlek/show/6448); fényképek: [Berta Mill in Tata](https://commons.wikimedia.org/wiki/Category:Berta_Mill_in_Tata), Globetrotter19 (CC BY-SA 3.0), szabadoszoltan (CC BY-SA 2.5 hu); Panoramax-utcaképek (SIDLER22, CC BY-SA 4.0, 2025).
+- Volt zsinagóga és Szakkórház: Joxy (CC BY 2.5), Globetrotter19 és Süveg József (CC BY-SA 3.0), Wikimedia Commons ([zsinagóga](https://commons.wikimedia.org/wiki/Category:Synagogue_Tata)).
+- Váralja utca 14–24.: Mapillary-utcaképek (grozsa11, CC BY-SA 4.0, 2026. október), Globetrotter19 képei a Wikimedia Commonson (CC BY-SA 3.0, 2011 és 2015).
+- Rákóczi utca, Kossuth tér 18.: Mapillary-utcaképek (istefanos, CC BY-SA 4.0, 2018), Globetrotter19 képei a Wikimedia Commonson (CC BY-SA 3.0, 2015).
+- Kalóz Fregatt: Mapillary-utcaképek (grin, istefanos, vst, CC BY-SA 4.0, 2015–2022) és Panoramax (SIDLER22, CC BY-SA 4.0, 2025. április).
+- Üzletsor a Lidllel szemben: saját fénykép és Mapillary-utcaképek (geox123, CC BY-SA 4.0, 2019. július).
+- Nepomucenus-malom: Pasztilla aka Attila Terbócs (CC BY-SA 4.0, 2021 és 2023), Wikimedia Commons ([gyűjtemény](https://commons.wikimedia.org/wiki/Category:Nepomucenus_Mill_in_Tata)).
 - Trambulin Fejlesztőház, Malom és Kacsa, Mona Lisa, Tópart utca: Panoramax-utcaképek (SIDLER22, CC BY-SA 4.0, 2025).
 - Új út: Globetrotter19 képei (CC BY-SA 3.0): [Jávorka iskola](https://commons.wikimedia.org/wiki/File:J%C3%A1vorka_Szakk%C3%A9pz%C5%91_Iskola_%C3%A9s_Koll%C3%A9gium._-_Tata,_%C3%9Aj_%C3%BAt.JPG), [hidak a csatorna felett](https://commons.wikimedia.org/wiki/File:H%C3%ADdak_az_%C3%9Aj_%C3%BAti_csatorna_felett_-_Kom%C3%A1rom-Esztergom_megye,_Tata.JPG), [a csatorna a Piac térnél](https://commons.wikimedia.org/wiki/File:Az_%C3%9Aj_%C3%BAti_csatorna_a_Piac_t%C3%A9r_k%C3%B6zel%C3%A9ben_-_Tata.JPG); Panoramax-utcaképek (SIDLER22, CC BY-SA 4.0, 2025); [a Jávorka története](https://hu.wikipedia.org/wiki/KASzC_J%C3%A1vorka_S%C3%A1ndor_Mez%C5%91gazdas%C3%A1gi_%C3%A9s_%C3%89lelmiszeripari_Technikum,_Szakk%C3%A9pz%C5%91_Iskola_%C3%A9s_Koll%C3%A9gium_(Tata)), [az Új úti iskola játszótere](https://tata.hu/korszeru-jatszoter-epult-az-uj-uti-iskolaban/), [Buddha Gym](https://www.programturizmus.hu/partner-buddha-gym-sportkozpont.html).
 - Benzinkutak: a két hálózat színei Globetrotter19 képei szerint ([Baja](https://commons.wikimedia.org/wiki/File:MOL_Tankstelle,_2023_Baja.jpg), [Kiskőrös](https://commons.wikimedia.org/wiki/File:D%C3%B3zsa_Stra%C3%9Fe,_OMV_Tankstelle,_2021_Kisk%C5%91r%C3%B6s.jpg), CC BY-SA 3.0).
@@ -92,7 +102,7 @@ A fényképek és a rajzok csak mintául, méretvételre szolgáltak, egyik sinc
 - Élővilág: [nutriák Tatán](https://stud.mater.uni-mate.hu/13217/2/839472852.pdf), [a tatai Öreg-tó Natura 2000 terve](https://termeszetvedelem.hu/wp-content/uploads/2023/08/HUDI10006_Tatai_Oreg_to_tiszt_vegl_jovahagyott.pdf), [Tata környezetvédelmi programja](https://tata.hu/wp-content/uploads/2022/10/Tata-varos-kornyezetvedelmi-programja-2024-2029.pdf).
 - Dunaalmás: [a község honlapja](https://dunaalmas.hu/index.php/dunaalmas), [Műemlékem.hu](https://muemlekem.hu/muemlek/show/6149); fényképek a Wikimedia Commonsról: Szeder László (CC BY-SA 4.0), Pasztilla (CC BY-SA 4.0), Porbóllett (CC BY-SA 3.0 és 4.0), a Bz motorvonat: Jan Pešula (CC0).
 - Neszmély: [katolikus templom](https://commons.wikimedia.org/wiki/Category:Church_of_the_Nativity_of_the_Virgin_Mary_in_Neszm%C3%A9ly), [református templom](https://commons.wikimedia.org/wiki/Category:Reformed_church_in_Neszm%C3%A9ly), [hajóskanzen](https://commons.wikimedia.org/wiki/Category:River_ship_exhibition_in_Neszm%C3%A9ly): Szeder László, Pasztilla, Lysippos, Vadaro (CC BY-SA 4.0), Kaboldy (CC BY-SA 3.0); a komp: [Petr Štefek](https://commons.wikimedia.org/wiki/File:Kompa_Radvan_nad_Dunajom_-_Neszmely.jpg) (CC BY 3.0); a pati szivattyútelep: [Szeder László](https://commons.wikimedia.org/wiki/File:Pat08.JPG) (CC BY-SA 4.0); hajóadatok: [Hajóregiszter](https://hajoregiszter.hu/).
-- Archív légifotó a Fényes fasor, az Új út, az Almási úti temető, a Trambulin környéke, a Vértesszőlősi út vége, a sárkányhajó-bázis, a Cseke-tó, az Est mozi, a Dornyai Béla, a Perényi és a Zsigmond utca, a Hotel Kiss, a Május 1. út, az autóbusz-állomás, a Kőkút köz, az Egység utca, az Öreg-tó partja és Dunaalmás hegyoldalának méréséhez: a FÖMI, illetve a Lechner Tudásközpont 2011 és 2016 közötti állami ortofotói, az [OpenStreetMap magyar közösségének kiszolgálójáról](https://wiki.openstreetmap.org/wiki/Hungary/Ortofot%C3%B3k).
+- Archív légifotó a Fényes fasor, az Új út, az Almási úti temető, a Trambulin környéke, a Vértesszőlősi út vége, a sárkányhajó-bázis, a Cseke-tó, az Est mozi, a Dornyai Béla, a Perényi és a Zsigmond utca, a Hotel Kiss, a Május 1. út, az autóbusz-állomás, a Kőkút köz, az Egység utca, a Hősök tere, a Fazekas, a Váralja, a Rákóczi és a Kocsi utca, Tóváros nagy házai, az Öreg-tó partja és Dunaalmás hegyoldalának méréséhez: a FÖMI, illetve a Lechner Tudásközpont 2011 és 2016 közötti állami ortofotói, az [OpenStreetMap magyar közösségének kiszolgálójáról](https://wiki.openstreetmap.org/wiki/Hungary/Ortofot%C3%B3k).
 - Est mozi: [a mozi története](https://estmozi.hu/a-mozi), [Tóváros mozitörténete](https://mozivilag.com/bejegyzes/tata-tovaros-mozitortenete-es-az-est-mozi).
 - Az Öreg-tó üzemi vízszintje: [Észak-dunántúli Vízügyi Igazgatóság](https://www.eduvizig.hu/eszak-dunantuli/vizgazdalkodas-vizszolgaltatas/vizkeszlet-gazdalkodas/felszini-vizeink/tavaink/tatai-oreg-to).
 
@@ -114,6 +124,8 @@ Hangulatában Tata, nem pontos mása. Az utak, az épületek alaprajza és a tav
 - az autóbusz-állomás peron felőli oldala, a kék tetős fedett rész és ami alatta van, a buszok helye;
 - a Perényi és a Zsigmond utcai házak hátsó oldala és udvara, a túloldali házak, valamint a Zsigmond utca elején álló sarokház;
 - a Hajdú utcában a Platán Pék udvarának beosztása és szintjei, a kávézó utcai nyílásainak osztása, több ház ablakainak helye és minden hátsó oldal;
+- a Váralja, a Rákóczi, a Fazekas és a Kocsi utca, valamint Tóváros nagy házainak udvari oldala és hátsó szárnyai; a Rákóczi utca üzletei a 2018-as, a Fazekas utca a 2025. márciusi, a Nepomucenus-malom a 2023-as állapotot mutatja;
+- a volt zsinagóga délnyugati ablakai, a Szakkórház udvari oldalai, a Május 1. út 24–36. kert felőli oldala, a Kalóz Fregatt udvara, a Lidllel szemközti üzletsor Oroszlányi utcai cégérei (2019-es állapot);
 - a Penny Stransky utcai hosszfala és északkeleti vége, az üzletsor középső része és udvari oldala, a tömbházak hátsó oldala, az épületek magassága; a boltok felirata a 2015–2018-as utcaképek szerinti, azóta változhatott;
 - a Platán étterem nyugati és udvari oldala, a szomszédos szálloda udvara, az öreg platán magassága, a Lebegő platán pontos alakja;
 - az Általér művészeti iskola, a Juniorka és a Kertvárosi óvoda homlokzata, a Református gimnázium új épülete, az Eötvös gimnázium főbejárata, valamint az iskolák és óvodák udvari oldala;
