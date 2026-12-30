@@ -12,6 +12,7 @@ Ez a tároló a kész, lefordított játékot tartalmazza.
 
 ## Részletesen kidolgozott helyek
 
+- az úthálózat városszerte: mért szélességek és burkolatok, járdák, szegélyek, lekerekített sarkok, kapubejárók
 - a vár a híddal és a palotával, a Cifra-malom, az Esterházy-kastély és a lovarda, az Öreg-tó
 - a Hajdú utca: a Vekker kávézó a teraszával, a Platán Pék a zöld kapuval és a mögötte húzódó udvarral, mindkét házsor, a Váralja utca 2. műemlék sarokháza
 - a Váralja utca 14–24. a cukrászdával, a vendéglővel és a lekerekített sarkú házzal
@@ -118,7 +119,7 @@ A fényképek és a rajzok csak mintául, méretvételre szolgáltak, egyik sinc
 - Élővilág: [nutriák Tatán](https://stud.mater.uni-mate.hu/13217/2/839472852.pdf), [a tatai Öreg-tó Natura 2000 terve](https://termeszetvedelem.hu/wp-content/uploads/2023/08/HUDI10006_Tatai_Oreg_to_tiszt_vegl_jovahagyott.pdf), [Tata környezetvédelmi programja](https://tata.hu/wp-content/uploads/2022/10/Tata-varos-kornyezetvedelmi-programja-2024-2029.pdf).
 - Dunaalmás: [a község honlapja](https://dunaalmas.hu/index.php/dunaalmas), [Műemlékem.hu](https://muemlekem.hu/muemlek/show/6149); fényképek a Wikimedia Commonsról: Szeder László (CC BY-SA 4.0), Pasztilla (CC BY-SA 4.0), Porbóllett (CC BY-SA 3.0 és 4.0), a Bz motorvonat: Jan Pešula (CC0).
 - Neszmély: [katolikus templom](https://commons.wikimedia.org/wiki/Category:Church_of_the_Nativity_of_the_Virgin_Mary_in_Neszm%C3%A9ly), [református templom](https://commons.wikimedia.org/wiki/Category:Reformed_church_in_Neszm%C3%A9ly), [hajóskanzen](https://commons.wikimedia.org/wiki/Category:River_ship_exhibition_in_Neszm%C3%A9ly): Szeder László, Pasztilla, Lysippos, Vadaro (CC BY-SA 4.0), Kaboldy (CC BY-SA 3.0); a komp: [Petr Štefek](https://commons.wikimedia.org/wiki/File:Kompa_Radvan_nad_Dunajom_-_Neszmely.jpg) (CC BY 3.0); a pati szivattyútelep: [Szeder László](https://commons.wikimedia.org/wiki/File:Pat08.JPG) (CC BY-SA 4.0); hajóadatok: [Hajóregiszter](https://hajoregiszter.hu/).
-- Archív légifotó a Fényes fasor, az Új út, az Almási úti temető, a Trambulin környéke, a Vértesszőlősi út vége, a sárkányhajó-bázis, a Cseke-tó, az Est mozi, a Dornyai Béla, a Perényi és a Zsigmond utca, a Hotel Kiss, a Május 1. út, az autóbusz-állomás, a Kőkút köz, az Egység utca, a Hősök tere, a Fazekas, a Váralja, a Rákóczi és a Kocsi utca, Tóváros nagy házai, az Öreg-tó partja és Dunaalmás hegyoldalának méréséhez: a FÖMI, illetve a Lechner Tudásközpont 2011 és 2016 közötti állami ortofotói, az [OpenStreetMap magyar közösségének kiszolgálójáról](https://wiki.openstreetmap.org/wiki/Hungary/Ortofot%C3%B3k).
+- Archív légifotó a Fényes fasor, az Új út, az Almási úti temető, a Trambulin környéke, a Vértesszőlősi út vége, a sárkányhajó-bázis, a Cseke-tó, az Est mozi, a Dornyai Béla, a Perényi és a Zsigmond utca, a Hotel Kiss, a Május 1. út, az autóbusz-állomás, a Kőkút köz, az Egység utca, a Hősök tere, a Fazekas, a Váralja, a Rákóczi és a Kocsi utca, Tóváros nagy házai, az Öreg-tó partja, Dunaalmás hegyoldala és az egész város úthálózatának méréséhez (FÖMI ortofotó 2016): a FÖMI, illetve a Lechner Tudásközpont 2011 és 2016 közötti állami ortofotói, az [OpenStreetMap magyar közösségének kiszolgálójáról](https://wiki.openstreetmap.org/wiki/Hungary/Ortofot%C3%B3k).
 - Est mozi: [a mozi története](https://estmozi.hu/a-mozi), [Tóváros mozitörténete](https://mozivilag.com/bejegyzes/tata-tovaros-mozitortenete-es-az-est-mozi).
 - Az Öreg-tó üzemi vízszintje: [Észak-dunántúli Vízügyi Igazgatóság](https://www.eduvizig.hu/eszak-dunantuli/vizgazdalkodas-vizszolgaltatas/vizkeszlet-gazdalkodas/felszini-vizeink/tavaink/tatai-oreg-to).
 
@@ -126,6 +127,7 @@ A fényképek és a rajzok csak mintául, méretvételre szolgáltak, egyik sinc
 
 Hangulatában Tata, nem pontos mása. Az utak, az épületek alaprajza és a tavak térkép szerintiek, de sok épület magassága és homlokzata generált. Becslés többek között:
 
+- az utak szegélye, a kapubejárók anyaga és a burkolat foltjai; az utak a 2016-os légifotó szerintiek, a később felújítottak régebbi állapotot mutathatnak;
 - a Tesco homlokzatának apróbb részletei, a cégtáblák és az autók helye a bevásárlónegyedben;
 - a Nagytemplom és a városháza magassága, a Kossuth téri házak hátsó szárnyai;
 - az edzőtábor több csarnokának, kis épületeinek és a játszótérnek a kinézete (az olimpiai karikák védett jelképek, ezért hiányoznak);
