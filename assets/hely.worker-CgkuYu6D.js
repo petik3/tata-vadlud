@@ -1,0 +1,1 @@
+const e=[];let t=t=>e.push(t);onmessage=e=>t(e.data),import(`./helymunka-B80Dqsj5.js`).then(n=>{t=n.fogad;for(let t of e.splice(0))n.fogad(t)}).catch(e=>postMessage({t:`hiba`,s:String(e&&e.message||e)}));
