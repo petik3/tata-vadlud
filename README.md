@@ -12,6 +12,7 @@ Ez a tároló a kész, lefordított játékot tartalmazza.
 
 ## Részletesen kidolgozott helyek
 
+- autós bejárás: a kezdőlap Autóval csoportjából vagy repülés közben a B billentyűvel autóba lehet ülni, és utcaszinten végigvezetni a városon; éjjel fényszóróval, telefonon érintéssel is
 - az úthálózat városszerte: mért szélességek és burkolatok, járdák, szegélyek, lekerekített sarkok, kapubejárók
 - a vár a híddal és a palotával, a Cifra-malom, az Esterházy-kastély és a lovarda, az Öreg-tó
 - a Hajdú utca: a Vekker kávézó a teraszával, a Platán Pék a zöld kapuval és a mögötte húzódó udvarral, mindkét házsor, a Váralja utca 2. műemlék sarokháza
