@@ -20,7 +20,7 @@ Ez a tároló a kész, lefordított játékot tartalmazza.
 - a Rákóczi utca mindkét házsora, a Kastély tér 1. az íves kapuval
 - a Fazekas utca és a Kocsi utca végig, 110 egyenként felépített házzal, kapukkal, kerítésekkel; a Fekete út torkolata a gyalogos-szigettel
 - tizenkilenc utca házról házra, kertekkel, kerítésekkel, bejárókkal: Dózsa György utca (84 ház, nyitott útárokkal), Nagykert utca (93), Kiss Ernő utca (67), Esze Tamás utca (59), Nefelejcs utca (55), Kálvária utca (46), Mocsai utca (46), Arany János utca (44), Balogh Ferenc utca (26), Móricz Zsigmond tér (24), Környei köz (14), Fekete út (12), Wass Albert utca (7), Baji út (52), Mikovényi Sámuel utca páratlan oldala (32), Hullám utca (27), Dadi utca felső szakasza (27), Jázmin utca déli oldala (20), Dobozi Mihály utca (9)
-- 87 elszórt ház szabad utcaképek alapján, és további 145 ház valódi falszíne
+- 79 elszórt ház szabad utcaképek alapján, és további 145 ház valódi falszíne
 - a város többi, mintegy tízezer háza jellegre: eresszel, ablakokkal, kapuval, kerítéssel, a légifotóról mért tetőszínnel, a kerítések mögött bokrokkal
 - járókelők arccal, évszakhoz illő ruhában, természetes járással; vendégek a teraszokon; részletes autók és autóbuszok
 - 85 ezer fa a légifotóról felismert helyén és méretében
@@ -55,7 +55,7 @@ Ez a tároló a kész, lefordított játékot tartalmazza.
 - az Almási úti temető, a Trambulin Fejlesztőház és a szemközti tér a játszótérrel
 - a Vértesszőlősi út vége: két benzinkút és egy szerviztelep, mellettük az ételudvar a Fáklya utcában
 - bevásárlónegyed az Új út és a Május 1. út között a Meridián üzletházzal, a Lidllel szemközti üzletsorral, Piac tér, Tesco
-- Bacsó Béla lakótelep, a Szent István utca és a Gesztenye fasor társasházai
+- Bacsó Béla lakótelep és környéke: a Szent István utca, a Jázmin utca, a Zrínyi Miklós utca, a Kalló utca és a Gesztenye fasor, összesen 168 ház részletesen, kerítésekkel, kapukkal, fasorokkal, szabad utcaképek alapján
 - vasútállomás: felvételi épület, peronok, gyaloghíd, sínek
 - a Zsigmond és a Jázmin utca sarkának üzletei, a Jázmin utca vége a Castanea gyógyszertárral
 - Gesztenye fasor: a Geszti Fagyizó és Kávézó a szomszédos házakkal, kerítésekkel, fákkal
@@ -112,6 +112,7 @@ A fényképek és a rajzok csak mintául, méretvételre szolgáltak, egyik sinc
 - Fazekas utca, Kocsi utca, Dózsa György utca, Nagykert utca, Esze Tamás utca, Kiss Ernő utca, Nefelejcs utca, Mocsai utca, Arany János utca, Kálvária utca, Móricz Zsigmond tér, Balogh Ferenc utca, Környei köz, Fekete út, Wass Albert utca, Hullám utca, Dadi utca, Baji út, Tanoda tér, a Lidl környéke, Barta cukrászda, Földes étterem, Pizza Corner, Alfa Vendéglő: Panoramax-utcaképek (SIDLER22, CC BY-SA 4.0, 2025. március–július). Hotel Gottwald: Panoramax (vasony, CC BY-SA 4.0, 2024. június), [a szálloda honlapja](https://gottwald.hu/).
 - Dobozi Mihály utca és az elszórt házak: Panoramax-utcaképek (SIDLER22 és más közreműködők, CC BY-SA 4.0, 2025. március–július). Az utcanevek és a kereszteződések: © OpenStreetMap közreműködői.
 - Mikovényi Sámuel utca, Jázmin utca: saját videó (2026. december).
+- Szent István utca, Jázmin utca, Zrínyi Miklós utca, Kalló utca, Gesztenye fasor: Panoramax-utcaképek (SIDLER22, CC BY-SA 4.0, 2025. április). A képek nem részei a játéknak.
 - Dunaalmás épületei és fái: a 2016-os légifelvétel és © OpenStreetMap közreműködői; huszonnyolc ház falszíne és ablakai: Panoramax-utcaképek („utvonalfelmeresek”, CC BY-SA 4.0, 2026. március). A képek nem részei a játéknak.
 - Az emberek, ruháik és járásuk, az autók és az autóbuszok: saját, számítással készült modellek; valódi személyt, márkajelzést vagy rendszámot nem ábrázolnak.
 - Tóvárosi Gyógyszertár és környéke: Mapillary-utcaképek (SIDLER22, CC BY-SA 4.0, 2025. március). A gyógyszertárak lajstroma: [orvosok.hu](https://www.orvosok.hu/gyogyszertar/tata/), [patikaradar.hu](https://www.patikaradar.hu/patikak/telepulesek/tata/); az Angyal Patika [nyilvános oldala](https://www.facebook.com/AngyalPatika/), csak megnézve.
